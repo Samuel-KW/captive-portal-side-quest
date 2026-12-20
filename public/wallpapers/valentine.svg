@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs><path id="heart" d="M0 17-16 1C-29-13-9-25 0-10 9-25 29-13 16 1Z"/></defs>
+  <g stroke="#ba788c" fill="none" stroke-width="1.5" stroke-linejoin="round" opacity=".35"><use href="#heart" transform="translate(46 46) rotate(-16)"/><use href="#heart" transform="translate(184 157) rotate(14) scale(.85)"/></g>
+  <g fill="#ba788c" opacity=".17"><use href="#heart" transform="translate(177 40) rotate(12) scale(.55)"/><use href="#heart" transform="translate(59 174) rotate(-12) scale(.65)"/><use href="#heart" transform="translate(119 107) scale(.25)"/><use href="#heart" transform="translate(118 216) scale(.2)"/></g>
+</svg>

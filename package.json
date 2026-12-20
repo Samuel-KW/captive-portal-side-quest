@@ -1,0 +1,12 @@
+{
+  "name": "captive-portal-side-quest",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build"
+  },
+  "devDependencies": { "typescript": "~5.8.3", "vite": "^6.4.1" },
+  "engines": { "node": ">=22.13.0" }
+}
