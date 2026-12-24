@@ -3,6 +3,7 @@ import { transition, canConnect, parseGameMessage } from './gate.js';
 import type { GateState, GateEvent } from './gate.js';
 import { portalRequest, redirectTarget, type PortalStatusResponse } from './api.js';
 import { themes, selectTheme } from './themes.js';
+import { fingerprint } from './util.js';
 
 function element<T extends HTMLElement = HTMLElement>(id: string): T {
 	const node = document.getElementById(id);
@@ -123,7 +124,7 @@ function startGame() {
 	window.addEventListener('pageshow', checkDeadline);
 	startedAt = Date.now();
 	schedule(startedAt + config.loadTimeoutMs, 'LOAD_TIMEOUT');
-	frame.src = config.gameUrl;
+	frame.src = `${config.gameUrl}?seed=${fingerprint}`;
 }
 function stopGame() {
 	clearTimer();
